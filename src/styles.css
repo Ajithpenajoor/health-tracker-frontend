@@ -1,0 +1,119 @@
+/* Background & Base */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #a8edea, #fed6e3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card/Form container */
+form {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Heading */
+h1, h2, h3 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333333;
+  font-weight: 600;
+}
+
+/* Input fields & dropdown */
+input,
+select {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 15px;
+  transition: 0.3s border;
+}
+
+input:focus,
+select:focus {
+  border-color: #60a3bc;
+  outline: none;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: linear-gradient(to right, #43cea2, #185a9d);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  color: black;
+  margin: 5px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+}
+
+.tabs button.active {
+  background: #43cea2;
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+
+/* Result area */
+.result {
+  margin-top: 25px;
+  text-align: center;
+  color: #222;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animated-fade {
+  animation: fadeIn 0.5s ease-in-out;
+}
